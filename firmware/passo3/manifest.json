@@ -1,0 +1,16 @@
+{
+  "name": "Mokona Frienda - Base fisica - Passo 3 (OLED + NFC + Bluetooth)",
+  "version": "passo3-ble-v1",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "passo3_ble.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

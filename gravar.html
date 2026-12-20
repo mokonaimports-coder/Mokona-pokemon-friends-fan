@@ -2,7 +2,7 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Gravar a base · jogo de fã (Passo 2)</title>
+<title>Gravar a base · jogo de fã (Passo 3 · Bluetooth)</title>
 <style>
 @font-face{font-family:"Pixelify Sans";src:url("fonts/PixelifySans-VariableFont_wght.ttf") format("truetype");font-weight:400 700;font-display:swap}
 *{box-sizing:border-box}
@@ -40,11 +40,24 @@ code{font-family:ui-monospace,monospace;background:#B9C2B0;border-radius:4px;pad
 .discreto code{background:#5a5f6b;color:#fff}
 </style></head>
 <body><div class="wrap">
-<h1>Gravar a base · Passo 2</h1>
-<p class="sub">Telinha OLED + 1º leitor NFC. Leva uns 30 segundos.</p>
+<h1>Gravar a base · Passo 3 (Bluetooth)</h1>
+<p class="sub">Telinha OLED + 1º leitor NFC + Bluetooth para a mesa no celular.</p>
 
 <div class="caixa">
-<h2>1. Ligue o leitor NFC (com o ESP32 desligado)</h2>
+<h2>Passo 3 · Bluetooth (mesa no celular)</h2>
+<p>Mesmos fios do Passo 2 — <b>não precisa mudar nenhum fio!</b> Só ligar o cabo USB e clicar no botão amarelo abaixo:</p>
+<div class="btn-area">
+<esp-web-install-button manifest="firmware/passo3/manifest.json">
+<button slot="activate" class="gravar">Conectar e Gravar (Passo 3 · Bluetooth)</button>
+<span slot="unsupported" class="aviso-nav">Este navegador não consegue gravar. Abra no Chrome ou no Edge, no computador.</span>
+<span slot="not-allowed" class="aviso-nav">Abra esta página pelo endereço https para poder gravar.</span>
+</esp-web-install-button>
+</div>
+<p style="margin:8px 0 0;font-size:15px">✅ Deu certo quando a telinha mostrar <b>NFC PRONTO!</b> e <b>BT: aguardando...</b>. Depois abra <a href="mesa.html">a mesa no celular</a> e toque em <b>📡 Base BT</b> → <b>MokonaFrienda</b>.</p>
+</div>
+
+<div class="caixa">
+<h2>Fios do leitor NFC (iguais ao Passo 2) (com o ESP32 desligado)</h2>
 <div class="fios">
 <p>A telinha continua igual: <b>não mude os fios dela</b>.</p>
 <p>Antes de ligar, deixe a <b>chavinha da placa vermelha</b> assim: <b>1 = OFF</b> e <b>2 = ON</b>.</p>
