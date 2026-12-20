@@ -1,0 +1,16 @@
+{
+  "name": "Mokona Frienda - Base fisica - Passo 1 (telinha OLED)",
+  "version": "passo1-v1",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "passo1_oled.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}

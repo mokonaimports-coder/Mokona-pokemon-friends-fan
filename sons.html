@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Sons · jogo de fã (opções para ouvir)</title>
+<style>
+@font-face{font-family:"Pixelify Sans";src:url("fonts/PixelifySans-VariableFont_wght.ttf") format("truetype");font-weight:400 700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#2B2B3A;background-image:repeating-linear-gradient(0deg,rgba(255,255,255,.025) 0 2px,transparent 2px 4px);color:#E8EEDC;font-family:"Pixelify Sans",ui-monospace,monospace;padding:14px 12px 30px}
+main{max-width:520px;margin:0 auto}
+h1{font-size:28px;margin:4px 0 2px;color:#F2C744;text-align:center}
+.intro{text-align:center;font-size:15px;margin:0 0 14px;color:#CFE3CF}
+.grupo{background:#CFE3CF;color:#1E1E2A;border:4px solid #1E1E2A;border-radius:26px 11px 26px 11px;box-shadow:inset 0 0 0 2px #8A8AA0,5px 5px 0 rgba(0,0,0,.35);padding:10px 12px 12px;margin:0 0 16px}
+h2{margin:0;font-size:24px}
+.sub{margin:2px 0 8px;font-size:14px;color:#3C4A3C}
+.op{margin:0 0 10px}
+button.tocar{width:100%;height:58px;border:3px solid #1E1E2A;border-radius:18px 7px 18px 7px;background:#F2C744;color:#1E1E2A;font:700 24px "Pixelify Sans",monospace;box-shadow:4px 4px 0 #1E1E2A;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px}
+button.tocar:active,button.tocar.ativo{transform:translate(3px,3px);box-shadow:1px 1px 0 #1E1E2A}
+button.tocar.ativo{background:#9CCB7A}
+.play{font-size:18px}
+.desc{font-size:14px;margin:7px 4px 0;color:#1E1E2A}
+.dur{color:#3C4A3C;font-size:12px}
+.grupo[data-grupo="erro"] button.tocar{background:#E8EEDC}
+.grupo[data-grupo="metal"] button.tocar{background:#C9D0DA}
+.grupo[data-grupo="bloqueio"] button.tocar{background:#E8B36A}
+.aviso{font-size:12px;text-align:center;color:#CFE3CF;margin-top:8px;line-height:1.35}
+#nl-badge-frame,iframe[title="Powered by Netlify"]{display:none!important}
+.esc{font-size:13px;background:#3E9B4F;color:#fff;border:2px solid #1E1E2A;border-radius:9px 4px 9px 4px;padding:1px 7px;white-space:nowrap}
+.niv{font-size:17px;font-weight:700;margin:10px 0 6px;color:#1E1E2A;border-bottom:2px dashed #8A8AA0;padding-bottom:2px}
+.grupo[data-grupo="niveis"] button.tocar{background:#F2C744}
+</style></head>
+<body><main>
+<h1>Sons da mesa</h1>
+<p class="intro">Toque num botão para ouvir. Escolha o que mais combina com cada momento.</p>
+<section class="grupo" data-grupo="acerto"><h2>💥 Acerto</h2><p class="sub">Quando o golpe acerta: toca junto com o número de dano.</p><div class="op"><button class="tocar" data-som="acerto_A" aria-label="Tocar Acerto A"><span class="play">▶</span> Acerto A <span class="esc">✓ escolhido</span></button><div class="desc">Soco seco: baque grave com um estalo curto. <span class="dur">0,32 s</span></div></div>
+<div class="op"><button class="tocar" data-som="acerto_B" aria-label="Tocar Acerto B"><span class="play">▶</span> Acerto B</button><div class="desc">Pancada dupla: dois impactos seguidos, “pá-pum”. <span class="dur">0,42 s</span></div></div>
+<div class="op"><button class="tocar" data-som="acerto_C" aria-label="Tocar Acerto C"><span class="play">▶</span> Acerto C</button><div class="desc">Impacto arcade: estouro com o tom descendo em degraus. <span class="dur">0,38 s</span></div></div>
+</section>
+<section class="grupo" data-grupo="erro"><h2>💨 Erro</h2><p class="sub">Quando o golpe erra.</p><div class="op"><button class="tocar" data-som="erro_A" aria-label="Tocar Erro A"><span class="play">▶</span> Erro A</button><div class="desc">“Fiú”: assobio de vento que passa rápido. <span class="dur">0,45 s</span></div></div>
+<div class="op"><button class="tocar" data-som="erro_B" aria-label="Tocar Erro B"><span class="play">▶</span> Erro B</button><div class="desc">“Vupt”: tom curto que cai, como algo passando longe. <span class="dur">0,34 s</span></div></div>
+<div class="op"><button class="tocar" data-som="erro_C" aria-label="Tocar Erro C"><span class="play">▶</span> Erro C <span class="esc">✓ escolhido</span></button><div class="desc">“Puf”: sopro curto e abafado. <span class="dur">0,3 s</span></div></div>
+</section>
+<section class="grupo" data-grupo="metal"><h2>🛡️ Metal</h2><p class="sub">Quando a DEF deixa a ficha blindada, na pausa.</p><div class="op"><button class="tocar" data-som="metal_A" aria-label="Tocar Metal A"><span class="play">▶</span> Metal A <span class="esc">✓ escolhido</span></button><div class="desc">Placas encaixando: cliques metálicos com ressonância. <span class="dur">0,7 s</span></div></div>
+<div class="op"><button class="tocar" data-som="metal_B" aria-label="Tocar Metal B"><span class="play">▶</span> Metal B</button><div class="desc">Armadura fechando: arrasto metálico e um “clank” no fim. <span class="dur">0,65 s</span></div></div>
+<div class="op"><button class="tocar" data-som="metal_C" aria-label="Tocar Metal C"><span class="play">▶</span> Metal C</button><div class="desc">Brilho de aço: “tlim” agudo com cintilação. <span class="dur">0,6 s</span></div></div>
+</section>
+<section class="grupo" data-grupo="bloqueio"><h2>⛔ Bloqueio</h2><p class="sub">Quando o ataque bate na blindagem: metal misturado com erro.</p><div class="op"><button class="tocar" data-som="bloqueio_A" aria-label="Tocar Bloqueio A"><span class="play">▶</span> Bloqueio A</button><div class="desc">Clang seco de metal com o sopro do erro logo depois. <span class="dur">0,6 s</span></div></div>
+<div class="op"><button class="tocar" data-som="bloqueio_B" aria-label="Tocar Bloqueio B"><span class="play">▶</span> Bloqueio B</button><div class="desc">“Tang” grave de escudo com o “vupt” do erro. <span class="dur">0,6 s</span></div></div>
+<div class="op"><button class="tocar" data-som="bloqueio_C" aria-label="Tocar Bloqueio C"><span class="play">▶</span> Bloqueio C <span class="esc">✓ escolhido</span></button><div class="desc">Ricochete: clang agudo que escorrega, com um “puf”. <span class="dur">0,55 s</span></div></div>
+</section>
+<section class="grupo" data-grupo="niveis"><h2>📈 Acerto por nível</h2><p class="sub">O som de acerto fica mais forte conforme o dano, para dar para sentir o golpe.</p>
+<div class="niv">Nível 1 · 1 a 3 de dano</div>
+<div class="op"><button class="tocar" data-som="acerto_A" aria-label="Tocar Nível 1 · Acerto A ✓ escolhido"><span class="play">▶</span> Nível 1 · Acerto A ✓ escolhido</button><div class="desc">Soco seco: baque grave com um estalo curto. <span class="dur">0,32 s</span></div></div>
+<div class="niv">Nível 2 · 4 a 6 de dano</div>
+<div class="op"><button class="tocar" data-som="acerto_nivel2_B" aria-label="Tocar Nível 2 · B"><span class="play">▶</span> Nível 2 · B</button><div class="desc">Mesmo soco do Acerto A, mais grave e com mais corpo, um pouco mais longo. <span class="dur">0,48 s</span></div></div>
+<div class="op"><button class="tocar" data-som="acerto_nivel2_C" aria-label="Tocar Nível 2 · C"><span class="play">▶</span> Nível 2 · C</button><div class="desc">O soco do Acerto A seguido de um segundo baque grave curtinho. <span class="dur">0,52 s</span></div></div>
+<div class="niv">Nível 3 · 7 ou mais de dano</div>
+<div class="op"><button class="tocar" data-som="acerto_nivel3_B" aria-label="Tocar Nível 3 · B"><span class="play">▶</span> Nível 3 · B</button><div class="desc">Pancada forte: grave enorme, estalo e um estrondo curto no fim. <span class="dur">0,95 s</span></div></div>
+<div class="op"><button class="tocar" data-som="acerto_nivel3_C" aria-label="Tocar Nível 3 · C"><span class="play">▶</span> Nível 3 · C</button><div class="desc">Pancada forte em camadas, com uma cauda de tremor grave. <span class="dur">1,0 s</span></div></div>
+</section>
+<p class="aviso"><b>VERSÃO DE TESTE · sons</b><br>Jogo de fã gratuito, sem afiliação com The Pokémon Company, Nintendo, Game Freak, Takara Tomy ou Marvelous.<br>Todos os sons foram criados do zero para este jogo.</p>
+</main>
+<script>
+(function(){
+  var atual=null, atualBtn=null;
+  document.querySelectorAll("button.tocar").forEach(function(b){
+    b.addEventListener("click",function(){
+      if(atual){ atual.pause(); atual.currentTime=0; }
+      if(atualBtn) atualBtn.classList.remove("ativo");
+      var a=new Audio("sons/"+b.getAttribute("data-som")+".mp3");
+      atual=a; atualBtn=b; b.classList.add("ativo");
+      a.addEventListener("ended",function(){ b.classList.remove("ativo"); });
+      a.play().catch(function(){ b.classList.remove("ativo"); });
+    });
+  });
+})();
+</script>
+</body></html>

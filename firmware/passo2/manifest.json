@@ -1,0 +1,16 @@
+{
+  "name": "Mokona Frienda - Base fisica - Passo 2 (OLED + leitor NFC)",
+  "version": "passo2-v2.1",
+  "new_install_prompt_erase": false,
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "parts": [
+        {
+          "path": "passo2_nfc.bin",
+          "offset": 0
+        }
+      ]
+    }
+  ]
+}
